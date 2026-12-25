@@ -1,4 +1,10 @@
 # Hi there, I'm Arunavo Chowdhury 👋
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f8b12b75-1107-481e-b1f3-b40546e94bf6" width="1000" alt="Pixel art banner by 1041uuu"/>
+</p>
+<p align="right">
+  <sub>Art by <a href="https://www.tumblr.com/1041uuu">Yuta Toyoi (1041uuu)</a></sub>
+</p>
 
 **_Aspiring Software Engineer | AI Enthusiast | Frontend Developer_**
 
@@ -28,13 +34,17 @@
 
 **Deployment**
 
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=%2300C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
+![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=%2300C7B7) ![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
 
 ---
 
 
 ### 📊 GitHub Stats
 
-
-<img src="https://github-stats-extended.vercel.app/api?username=iamarunavo&theme=github_dark_dimmed&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=iamarunavo&theme=github_dark_dimmed&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages"/>
+<p align="center">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=iamarunavo&theme=github_dark_dimmed&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=iamarunavo&theme=github_dark_dimmed&hide_border=false&layout=compact" alt="Top Languages"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=iamarunavo&theme=github-dark-dimmed&hide_border=false&card_width=710" alt="GitHub Streak"/>
+</p>
