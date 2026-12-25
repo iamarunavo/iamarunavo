@@ -41,10 +41,10 @@
 
 ### 📊 GitHub Stats
 
-<p align="center">
+<p>
   <img height="170" src="https://github-stats-extended.vercel.app/api?username=iamarunavo&theme=github_dark_dimmed&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=iamarunavo&theme=github_dark_dimmed&hide_border=false&layout=compact" alt="Top Languages"/>
 </p>
-<p align="center">
+<p>
   <img src="https://streak-stats.demolab.com/?user=iamarunavo&theme=github-dark-dimmed&hide_border=false&card_width=710" alt="GitHub Streak"/>
 </p>
